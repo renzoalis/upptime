@@ -4,21 +4,21 @@
     "url": "https://oceba.gba.gov.ar",
     "icon": "https://icons.duckduckgo.com/ip3/oceba.gba.gov.ar.ico",
     "slug": "web",
-    "status": "down",
-    "uptime": "99.85%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.59%",
+    "status": "up",
+    "uptime": "99.83%",
+    "uptimeDay": "66.47%",
+    "uptimeWeek": "95.21%",
+    "uptimeMonth": "98.90%",
+    "uptimeYear": "99.50%",
     "time": 2003,
-    "timeDay": 1425,
-    "timeWeek": 2134,
-    "timeMonth": 2307,
+    "timeDay": 1832,
+    "timeWeek": 2149,
+    "timeMonth": 2305,
     "timeYear": 2123,
     "dailyMinutesDown": {
       "2026-11-02": 1428,
       "2026-11-01": 716,
-      "2026-12-21": 1
+      "2026-12-21": 483
     }
   },
   {
@@ -26,21 +26,21 @@
     "url": "https://oceba.gba.gov.ar/intranet",
     "icon": "https://icons.duckduckgo.com/ip3/oceba.gba.gov.ar.ico",
     "slug": "intranet",
-    "status": "down",
-    "uptime": "99.84%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.59%",
+    "status": "up",
+    "uptime": "99.82%",
+    "uptimeDay": "66.49%",
+    "uptimeWeek": "95.21%",
+    "uptimeMonth": "98.90%",
+    "uptimeYear": "99.50%",
     "time": 1978,
-    "timeDay": 1184,
-    "timeWeek": 2296,
-    "timeMonth": 2339,
+    "timeDay": 1595,
+    "timeWeek": 2254,
+    "timeMonth": 2328,
     "timeYear": 2117,
     "dailyMinutesDown": {
       "2026-11-02": 1430,
       "2026-11-01": 715,
-      "2026-12-21": 1
+      "2026-12-21": 483
     }
   },
   {
@@ -48,21 +48,21 @@
     "url": "https://oceba.gba.gov.ar/extranet",
     "icon": "https://icons.duckduckgo.com/ip3/oceba.gba.gov.ar.ico",
     "slug": "extranet",
-    "status": "down",
-    "uptime": "99.84%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.59%",
-    "time": 1715,
-    "timeDay": 4190,
-    "timeWeek": 2812,
-    "timeMonth": 2256,
-    "timeYear": 1853,
+    "status": "up",
+    "uptime": "99.82%",
+    "uptimeDay": "66.51%",
+    "uptimeWeek": "95.22%",
+    "uptimeMonth": "98.90%",
+    "uptimeYear": "99.50%",
+    "time": 1716,
+    "timeDay": 3161,
+    "timeWeek": 2715,
+    "timeMonth": 2252,
+    "timeYear": 1854,
     "dailyMinutesDown": {
       "2026-11-02": 1432,
       "2026-11-01": 713,
-      "2026-12-21": 1
+      "2026-12-21": 482
     }
   },
   {
@@ -71,11 +71,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/oceba.gba.gov.ar.ico",
     "slug": "servidor-de-archivos",
     "status": "down",
-    "uptime": "99.50%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.59%",
+    "uptime": "99.49%",
+    "uptimeDay": "66.49%",
+    "uptimeWeek": "95.21%",
+    "uptimeMonth": "98.90%",
+    "uptimeYear": "99.50%",
     "time": 2562,
     "timeDay": 703,
     "timeWeek": 2285,
@@ -84,7 +84,7 @@
     "dailyMinutesDown": {
       "2026-11-02": 1433,
       "2026-11-01": 712,
-      "2026-12-21": 0
+      "2026-12-21": 483
     }
   }
 ]
